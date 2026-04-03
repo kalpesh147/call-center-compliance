@@ -29,7 +29,7 @@ def transcribe_audio(audio_bytes: bytes, language: str) -> str:
         file=("audio.mp3", audio_bytes, "audio/mp3"),
         model="whisper-large-v3",
         language=lang_code,
-        prompt="This is a customer service call from GUVI Institution about courses, EMI, fees, placement.",
+        prompt="This is a sales call from GUVI Institution India. Topics include Data Science courses, EMI payment options, course fees, placement support, IIT Madras, HCL, career transition, Python, machine learning.",
         response_format="text"
     )
     return str(transcription).strip()
